@@ -1,16 +1,18 @@
 {
-  "updatedAt": "2026-12-23T20:36:29.007920+00:00",
-  "fixturePlayers": 158,
-  "cached": 132,
-  "refreshedThisRun": 18,
+  "updatedAt": "2026-12-24T15:39:10.142896+00:00",
+  "fixturePlayers": 106,
+  "cached": 88,
+  "refreshedThisRun": 3,
   "h2hRefreshed": 0,
-  "requestsUsed": 20,
-  "fixtures": 97,
+  "requestsUsed": 6,
+  "fixtures": 71,
   "fixtureErrors": [],
   "requestLimit": 20,
-  "remaining": 82,
+  "remaining": 54,
   "selectionPolicy": "Upcoming 48 hours first, then next 7 days; past matches excluded",
-  "coveragePercent": 83.54,
-  "errors": [],
+  "coveragePercent": 83.02,
+  "errors": [
+    "wta:85086: API authorization/quota failure HTTP 429"
+  ],
   "note": "No guessed rankings or percentages. API match-stats endpoint is not necessarily current-season only."
 }
